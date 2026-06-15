@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task Manager Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Task Manager</h2>
+
+    <input
+        type="text"
+        id="title"
+        placeholder="Task Title">
+
+    <input
+        type="text"
+        id="description"
+        placeholder="Task Description">
+</input>
+
+    <button onclick="addTask()">
+        Add Task
+    </button>
+
+    <button onclick="logout()">
+        Logout
+    </button>
+
+    <hr>
+
+    <div id="tasks"></div>
+
+</div>
+
+<script src="js/task.js"></script>
+
+</body>
+</html>
